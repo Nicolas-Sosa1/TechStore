@@ -1,0 +1,36 @@
+.tarjetaProducto{
+    border: 1px solid #ddd;
+    padding: 16px;
+    border-radius: 8px;
+    margin: 8px;
+    text-align: center;  
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+    width: 270px;
+    
+}
+
+.enStock {
+    color: green;
+    font-weight: bold;
+}
+
+.agotado {
+    color: red;
+    font-weight: bold;
+}
+
+.btnComprar {
+    background-color: #007dff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.btnComprar:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
